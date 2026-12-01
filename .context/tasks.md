@@ -1,4 +1,4 @@
-# Tasks — Habit Tracker
+# Tasks: Habit Tracker
 
 ## Now
 
